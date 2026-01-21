@@ -1,0 +1,11 @@
+pandas
+numpy
+setuptools
+google-cloud-storage
+pyyaml
+tensorflow
+keras
+scikit-learn
+joblib
+comet-ml
+dvc

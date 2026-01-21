@@ -1,0 +1,43 @@
+2026-01-21 18:11:23,007 - INFO -Data Processig Initialized
+2026-01-21 18:11:26,086 - INFO -Data Loaded succesfully for Data Processing
+2026-01-21 18:11:26,585 - INFO -Filtered users successfully.
+2026-01-21 18:11:29,149 - INFO -Scaling done for Data Processing
+2026-01-21 18:11:29,593 - INFO -Encoding done for Users and Anime
+2026-01-21 18:11:32,305 - INFO -Data Splitted Successfully
+2026-01-21 18:11:32,337 - INFO -Encoded decoded artifact succesfully : user2user_encoded
+2026-01-21 18:11:32,367 - INFO -Encoded decoded artifact succesfully : user2user_decoded
+2026-01-21 18:11:32,393 - INFO -Encoded decoded artifact succesfully : anime2anime_encoded
+2026-01-21 18:11:32,418 - INFO -Encoded decoded artifact succesfully : anime2anime_decoded
+2026-01-21 18:11:49,364 - INFO -All artifacts saved
+2026-01-21 18:11:54,327 - INFO -DF and SYNOPSIS_DF saved sucesffully
+2026-01-21 18:11:54,330 - INFO -Data Processing Pipeline Run Succesfully
+2026-01-21 18:12:17,901 - INFO -Model Training Initialized...
+2026-01-21 18:12:18,203 - INFO -Data Loaded Succesfully for Model Training
+2026-01-21 18:12:18,249 - INFO -Successfully read the YAML file
+2026-01-21 18:12:18,250 - INFO -Loaded config from config.yaml config/config.yaml
+2026-01-21 18:12:18,369 - INFO -Model Created Succesfully...
+2026-01-21 18:12:18,369 - INFO -Directories created to saved training model, weights and checkpoints
+2026-01-21 18:29:59,595 - INFO -Model Training Completed
+2026-01-21 18:29:59,595 - WARNING -You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2026-01-21 18:29:59,657 - INFO -Model Saved to artifacts/model\model.h5
+2026-01-21 18:29:59,668 - INFO -Extracting weights for user_embedding
+2026-01-21 18:29:59,675 - INFO -Extracting weights for anime_embedding
+2026-01-21 18:29:59,695 - INFO -User and Anime weights saved succesfully
+2026-01-21 23:28:05,645 - INFO -Model Training and Comet ML Initialized...
+2026-01-21 23:28:06,324 - INFO -Data Loaded Succesfully for Model Training
+2026-01-21 23:28:06,391 - INFO -Successfully read the YAML file
+2026-01-21 23:28:06,391 - INFO -Loaded config from config.yaml config/config.yaml
+2026-01-21 23:28:06,613 - INFO -Model Created Succesfully...
+2026-01-21 23:28:06,613 - INFO -Directories created to saved training model, weights and checkpoints
+2026-01-21 23:42:27,311 - INFO -Model Training and Comet ML Initialized...
+2026-01-21 23:42:27,645 - INFO -Data Loaded Succesfully for Model Training
+2026-01-21 23:42:27,726 - INFO -Successfully read the YAML file
+2026-01-21 23:42:27,726 - INFO -Loaded config from config.yaml config/config.yaml
+2026-01-21 23:42:27,894 - INFO -Model Created Succesfully...
+2026-01-21 23:42:27,895 - INFO -Directories created to saved training model, weights and checkpoints
+2026-01-21 23:56:51,620 - INFO -Model Training Completed
+2026-01-21 23:56:51,620 - WARNING -You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2026-01-21 23:56:51,684 - INFO -Model Saved to artifacts/model\model.h5
+2026-01-21 23:56:51,693 - INFO -Extracting weights for user_embedding
+2026-01-21 23:56:51,699 - INFO -Extracting weights for anime_embedding
+2026-01-21 23:56:51,710 - INFO -User and Anime weights saved succesfully
