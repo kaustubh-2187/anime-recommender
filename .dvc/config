@@ -1,0 +1,4 @@
+[core]
+    remote = firstremote
+['remote "firstremote"']
+    url = gs://dvc_bucket_2187/
