@@ -2,6 +2,9 @@ FROM jenkins/jenkins:lts
 
 USER root
 
+# -----------------------------
+# Install Docker CLI + Engine
+# -----------------------------
 RUN apt-get update && \
     apt-get install -y \
         ca-certificates \
@@ -11,11 +14,10 @@ RUN apt-get update && \
     mkdir -p /etc/apt/keyrings && \
     curl -fsSL https://download.docker.com/linux/debian/gpg \
         | gpg --dearmor -o /etc/apt/keyrings/docker.gpg && \
-    echo \
-      "deb [arch=amd64 signed-by=/etc/apt/keyrings/docker.gpg] \
-      https://download.docker.com/linux/debian \
-      trixie stable" \
-      > /etc/apt/sources.list.d/docker.list && \
+    echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/docker.gpg] \
+        https://download.docker.com/linux/debian \
+        trixie stable" \
+        > /etc/apt/sources.list.d/docker.list && \
     apt-get update && \
     apt-get install -y \
         docker-ce \
@@ -24,4 +26,24 @@ RUN apt-get update && \
     apt-get clean && \
     rm -rf /var/lib/apt/lists/*
 
+# -----------------------------
+# Install Google Cloud SDK + kubectl
+# -----------------------------
+RUN mkdir -p /etc/apt/keyrings && \
+    curl -fsSL https://packages.cloud.google.com/apt/doc/apt-key.gpg \
+        | gpg --dearmor -o /etc/apt/keyrings/google-cloud.gpg && \
+    echo "deb [signed-by=/etc/apt/keyrings/google-cloud.gpg] \
+        https://packages.cloud.google.com/apt cloud-sdk main" \
+        > /etc/apt/sources.list.d/google-cloud-sdk.list && \
+    apt-get update && \
+    apt-get install -y \
+        google-cloud-sdk \
+        kubectl \
+        google-cloud-sdk-gke-gcloud-auth-plugin && \
+    apt-get clean && \
+    rm -rf /var/lib/apt/lists/*
+
+# -----------------------------
+# Back to Jenkins user
+# -----------------------------
 USER jenkins
